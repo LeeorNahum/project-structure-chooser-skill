@@ -3,7 +3,7 @@ name: "project-structure"
 description: "Choose and normalize opinionated project, workspace, and repo structure. Always use when setting up, scaffolding, reorganizing, splitting, auditing, naming, git-initializing, or publishing a project; deciding whether a folder is a local workspace container, planning repo, full project root, web/app repo, firmware/library repo, or canonical publishable repo; installing local skills; or creating root docs and gitignore boundaries."
 metadata:
   author: "Leeor Nahum"
-  version: "2.16.2"
+  version: "2.16.3"
 ---
 
 # Project Structure
@@ -20,11 +20,11 @@ Infer the boundary from the task, current folder name, existing repo evidence, o
 
 This skill's decisions live in its references. Read every reference that touches the current task before acting. Do not skim. Each reference owns its concept and the body of this skill only routes to it. If a reference might cover what you are about to classify, name, create, initialize, or install, read it rather than guess. Re-read the owning reference whenever a decision in its area comes back up.
 
-- Read `references/definitions.md` first when classifying folders, naming, or choosing doc roles.
-- Read `references/workspace-containers.md` when a main folder contains many subfolders or repos, when deciding whether the container should be Git-controlled, or when setting up root files and gitignore for a workspace container.
-- Read `references/repo-boundaries.md` before initializing Git, adding a remote, naming a repo, or deciding whether a subfolder deserves GitHub.
-- Read `references/skill-installation.md` when installing local skills or deciding which repo owns skill submodules.
-- Read the matching folder reference before creating one of these folders: `references/folder-planning.md`, `references/folder-web.md`, `references/folder-firmware.md`, `references/folder-devices.md`, or `references/folder-brand.md`.
+- Read [the definitions reference](references/definitions.md) first when classifying folders, naming, or choosing doc roles.
+- Read [the workspace containers reference](references/workspace-containers.md) when a main folder contains many subfolders or repos, when deciding whether the container should be Git-controlled, or when setting up root files and gitignore for a workspace container.
+- Read [the repo boundaries reference](references/repo-boundaries.md) before initializing Git, adding a remote, naming a repo, or deciding whether a subfolder deserves GitHub.
+- Read [the skill installation reference](references/skill-installation.md) when installing local skills or deciding which repo owns skill submodules.
+- Read the matching folder reference before creating one of these folders: [the planning folder reference](references/folder-planning.md), [the web folder reference](references/folder-web.md), [the firmware folder reference](references/folder-firmware.md), [the devices folder reference](references/folder-devices.md), or [the brand folder reference](references/folder-brand.md).
 
 Assets are copyable templates meant to become files in another project. Use them as the starting point when a reference points to one. If no reference points to an asset, ask before using it.
 
@@ -57,7 +57,7 @@ Project Name/
     └── skills/
 ```
 
-Default strategy: initialize Git locally only so submodule-installed skills can exist. Use `main` as the only branch. No other branches are needed and none should be created. Commit the root routinely as a local checkpoint. Never add a remote. Read `references/workspace-containers.md` for the full setup including gitignore.
+Default strategy: initialize Git locally only so submodule-installed skills can exist. Use `main` as the only branch. No other branches are needed and none should be created. Commit the root routinely as a local checkpoint. Never add a remote. Read [the workspace containers reference](references/workspace-containers.md) for the full setup including gitignore.
 
 Do not treat contained folders as publishable just because the container is Git-controlled. A nested canonical deliverable folder may live inside an organizer and still become its own repo when justified.
 
@@ -83,7 +83,7 @@ If unsure whether the current folder is the artifact boundary or part of a large
 
 Use when the project is still being designed but already has product, software, hardware, or decision material.
 
-`Planning/` is the organizer. A planning repo lives directly under it as a canonical deliverable folder, usually ending in `-Plan`. The exact name should describe the planned surface or project. The active plan lives in `Docs/` using topic folders by default, one-topic-per-file markdown, and required planning frontmatter. Read `references/folder-planning.md` for the exact layout and maintenance rules.
+`Planning/` is the organizer. A planning repo lives directly under it as a canonical deliverable folder, usually ending in `-Plan`. The exact name should describe the planned surface or project. The active plan lives in `Docs/` using topic folders by default, one-topic-per-file markdown, and required planning frontmatter. Read [the planning folder reference](references/folder-planning.md) for the exact layout and maintenance rules.
 
 ### Full Project Root
 

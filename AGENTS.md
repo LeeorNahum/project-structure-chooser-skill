@@ -41,4 +41,4 @@ Reference loading paths belong in `SKILL.md` once. Other files assume the agent 
 
 - Reference loading covers each `references/` file.
 - Terms in references appear in `definitions.md`.
-- Bump `metadata.version` when behavior changes.
+- `metadata.version` bumped as the release-versioning skill requires.
