@@ -24,4 +24,4 @@ Use `<Project-or-Surface>-Web/` naming as the default pattern, following the sam
 
 Do not force a monorepo for a single small app. Use `apps/` and `packages/` only when there are multiple deployables or shared packages that justify the split.
 
-This reference covers only creating the folder. For deep web architecture, monorepo layout, rendering, routing, env contracts, deployment, and UI opinions, install and follow the [`web-repository-opinions`](https://github.com/LeeorNahum/web-repository-opinions-skill) skill. Expansion beyond creating the folder is owned by that skill.
+This reference covers only creating the folder. Web architecture, monorepo layout, rendering, routing, env contracts, deployment, and UI are decided inside the web repository, not here.

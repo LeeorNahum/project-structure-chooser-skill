@@ -28,4 +28,4 @@ Use the repo's existing firmware conventions before introducing new ones.
 
 For a minimal PlatformIO `.gitignore`, start from `assets/gitignore-firmware-platformio.template`, then adjust only for the repo's actual generated files and intentionally tracked editor settings.
 
-This reference covers only creating the folder. For board environments, hardware selectors, build flags, versioning, library dependencies, provisioning, and local values, install and follow the [`firmware-repository-opinions`](https://github.com/LeeorNahum/firmware-repository-opinions-skill) skill. Expansion beyond creating the folder is owned by that skill.
+This reference covers only creating the folder. Board environments, hardware selectors, build flags, versioning, library dependencies, provisioning, and local values are decided inside the firmware repository, not here.
